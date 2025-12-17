@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Navigator - Live View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Maze Navigator</h1>
+            <div class="connection-status" id="status">Connecting...</div>
+        </header>
+
+        <div class="main-content">
+            <div class="canvas-container">
+                <canvas id="mazeCanvas"></canvas>
+            </div>
+
+            <aside class="stats-panel">
+                <h2>Statistics</h2>
+                <div class="stat-item">
+                    <span class="stat-label">Moves:</span>
+                    <span class="stat-value" id="moveCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Goal Reached:</span>
+                    <span class="stat-value" id="goalStatus">No</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Current Position:</span>
+                    <span class="stat-value" id="position">(0, 0)</span>
+                </div>
+
+                <div class="legend">
+                    <h3>Legend</h3>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #4CAF50;"></div>
+                        <span>Start</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #F44336;"></div>
+                        <span>Goal</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #2196F3;"></div>
+                        <span>Current Position</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: rgba(33, 150, 243, 0.3);"></div>
+                        <span>Path Trail</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #333;"></div>
+                        <span>Walls</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="maze.js"></script>
+</body>
+</html>
